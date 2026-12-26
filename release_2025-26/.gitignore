@@ -1,0 +1,18 @@
+# Local input and generated results: never commit medical records.
+*.xlsx
+*.xls
+*.xlsb
+*.csv
+*.tsv
+*.parquet
+*.rds
+*.RData
+input/
+data/
+results/
+out/
+результаты*/
+проверка*/
+.ipynb_checkpoints/
+__pycache__/
+.env
